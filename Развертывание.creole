@@ -2,7 +2,10 @@
 
 Используется django и python. Если кто-то с этим не знаком, а очень хочется, рекомендую пройти туториал на https://www.djangoproject.com/
 
+Самый удобный и правильный способ делать все что описано ниже внутри [[https://virtualenv.pypa.io/en/latest/|virtualenv]]
+
 Чтобы проект завелся нужно:
+# git submodule update --init
 # pip install -r requirements.txt
 # В каталоге с сайтом сказать
 ** ./manage.py syncdb --all
