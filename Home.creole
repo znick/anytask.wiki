@@ -10,5 +10,5 @@
 == Ветки ==
 
 Есть 2 основные ветки:
-* develop - для разработки.
-* master - то, что в продакшене.
+* develop - то, что на anytask.org
+* master - то, что на anytask.urgu.org
