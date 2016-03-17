@@ -8,8 +8,6 @@
 * [[CodeStyles]]
 * [[Plugins]]
 
-== Ветки ==
+= Ветки =
 
-Есть 2 основные ветки:
-* develop - то, что на anytask.org
-* master - то, что на anytask.urgu.org
+* master - то, что на anytask.org
