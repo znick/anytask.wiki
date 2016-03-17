@@ -6,7 +6,7 @@
 
 Чтобы проект завелся нужно:
 # git submodule update --init
-# pip install -r requirements.txt
+# pip install -r requirements_local.txt
 # В каталоге с сайтом сказать
 ** ./manage.py syncdb --all
 ** ./manage.py migrate --fake
