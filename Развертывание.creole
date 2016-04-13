@@ -14,7 +14,7 @@
 
 == Полезные скрипты ==
 
-* ./create_shad.sh - импортирует тестовые данные (School, Course, Groups) в текущую sqlite3.db
+* ./import_test_data.sh - импортирует тестовые данные (School, Course, Groups) в текущую sqlite3.db
 * ./generate_test_db.sh - создает тестовую БД, создает пользователя user с паролем qwer, а затем  ./create_shad.sh
 
 == Стуктура ФС ==
